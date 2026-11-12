@@ -6,9 +6,9 @@
 ### Full-Stack Developer · AI/RAG Researcher · CSE Student @ AIUB
 
 <a href="https://octarnal.com"><img src="https://img.shields.io/badge/Octarnal-0ea5e9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
-<a href="https://www.muntahi-safwan.me"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
+<a href="https://www.muntahisafwan.com"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/muntahi-safwan/"><img src="https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-<a href="mailto:muntahi1212@gmail.com"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+<a href="mailto:hello@muntahisafwan.com"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 
 <br/><br/>
 

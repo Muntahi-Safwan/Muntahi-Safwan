@@ -1,168 +1,148 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=32&amp;pause=1500&amp;color=0EA5E9&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Muntahi+Safwan;Founder+%26+CEO%2C+Octarnal;Full-Stack+Developer;AI+%2F+RAG+Researcher" alt="Typing SVG" /></a>
+<a href="https://muntahisafwan.com"><img src="assets/hero.svg" width="100%" alt="Muntahi Safwan. Studio: I build software people run their work on. Founder of Octarnal, still a CSE student. Lab: research and code." /></a>
 
-### Founder & CEO, Octarnal
-### Full-Stack Developer · AI/RAG Researcher · CSE Student @ AIUB
+<br/>
 
-<a href="https://octarnal.com"><img src="https://img.shields.io/badge/Octarnal-0ea5e9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" /></a>
-<a href="https://www.muntahisafwan.com"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/muntahi-safwan/"><img src="https://img.shields.io/badge/LinkedIn-0ea5e9?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-<a href="mailto:hello@muntahisafwan.com"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=muntahi-safwan&amp;label=Profile%20Views&amp;color=0ea5e9&amp;style=for-the-badge" />
+<a href="https://muntahisafwan.com"><b>Portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://muntahisafwan.com/work/">Case studies</a> &nbsp;·&nbsp;
+<a href="https://muntahisafwan.com/writing/">Writing</a> &nbsp;·&nbsp;
+<a href="https://muntahisafwan.com/Muntahi-Safwan-CV.pdf">CV</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/muntahi-safwan/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://x.com/MuntahiSafwan">X</a> &nbsp;·&nbsp;
+<a href="mailto:hello@muntahisafwan.com">hello@muntahisafwan.com</a>
 
 </div>
 
 <br/>
 
-## 👋 About
+I build software that people run their work on, and I am still a student while I do it. I'm the founder of [Octarnal](https://octarnal.com), a software agency in Dhaka working with clients in the USA, Europe and Australia, and I study Computer Science and Engineering at AIUB. Most of what I know about running the technical side of a company I learned from the team I work with.
 
-I'm the founder of **Octarnal**, a Dhaka-based digital agency building UI/UX, full-stack web and mobile products, e-commerce platforms, and AI systems for clients across Bangladesh, North America, Europe, and the GCC. Alongside that I'm studying Computer Science Engineering at AIUB, and most of what I know about running the technical side of a company I've learned from working alongside our team.
-
-My work and interests sit at the intersection of full-stack engineering, AI-powered applications, and retrieval-augmented systems — I like taking an idea through the full path from concept to architecture to deployment.
+<table>
+<tr>
+<td width="33%" valign="top"><code>I SHIP</code><br/><br/>Products that are live and in use. Elorva has taken more than BDT&nbsp;3&nbsp;million in revenue. Octahive is open for sign-ups.</td>
+<td width="33%" valign="top"><code>I RESEARCH</code><br/><br/>A lossless audio codec paper in revision at a Springer Nature journal, and work on making GraphRAG cheaper.</td>
+<td width="33%" valign="top"><code>I SHARE</code><br/><br/>Cloister is open source, and I write down what the work teaches me.</td>
+</tr>
+</table>
 
 <br/>
 
-## 💼 What I Do
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### Full-Stack Development
-Modern web applications with attention to architecture, performance, and maintainability.
-
-**Focus:** SaaS apps · E-commerce platforms · Dashboards · REST APIs · Auth · Database design
-
+<a href="https://muntahisafwan.com/work/elorva/"><img src="assets/work-elorva.jpg" alt="Elorva case study" /></a>
+<br/><br/>
+<b>Elorva</b> &nbsp;<code>E-commerce platform</code>
+<br/>
+The online store, and the stock room behind it, for a luxury fragrance retailer in Bangladesh. More than BDT&nbsp;3&nbsp;million in revenue since launch.
+<br/><br/>
+<sub>Next.js · React · Express.js · MongoDB · SSLCommerz</sub>
+<br/>
+<a href="https://muntahisafwan.com/work/elorva/">Case study</a> · <a href="https://www.elorvabd.com">elorvabd.com</a>
 </td>
 <td width="50%" valign="top">
-
-### AI & Intelligent Systems
-Integrating modern AI into practical, production software.
-
-**Focus:** RAG · GraphRAG · Knowledge graphs · LLM-powered apps · Reinforcement learning
-
+<a href="https://muntahisafwan.com/work/myotherapy-directory/"><img src="assets/work-myotherapy-directory.jpg" alt="Myotherapy Directory case study" /></a>
+<br/><br/>
+<b>Myotherapy Directory</b> &nbsp;<code>Directory SaaS</code>
+<br/>
+A directory where people in Australia find a verified myotherapist, with an admin dashboard behind it.
+<br/><br/>
+<sub>TanStack Start · React · NestJS · PostgreSQL · Stripe</sub>
+<br/>
+<a href="https://muntahisafwan.com/work/myotherapy-directory/">Case study</a> · <a href="https://myotherapydirectory.com.au">myotherapydirectory.com.au</a>
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### Product Engineering
-Idea → Design → Architecture → Development → Deployment — end to end, not isolated features.
-
+<td width="50%" valign="top">
+<a href="https://muntahisafwan.com/work/octahive/"><img src="assets/work-octahive.jpg" alt="Octahive case study" /></a>
+<br/><br/>
+<b>Octahive</b> &nbsp;<code>My own product</code>
+<br/>
+Agency software with AI agents on the same roster as the team. The agents draft, and a person approves anything that leaves the workspace.
+<br/><br/>
+<sub>TanStack Start · React · NestJS microservices · Hermes · Cloudflare</sub>
+<br/>
+<a href="https://muntahisafwan.com/work/octahive/">Case study</a> · <a href="https://octahive.app">octahive.app</a>
 </td>
-<td valign="top">
-
-### Research
-Currently exploring **Adaptive Graph Compression** for efficient GraphRAG systems.
-
+<td width="50%" valign="top">
+<a href="https://muntahisafwan.com/work/cloister/"><img src="assets/work-cloister.jpg" alt="Cloister case study" /></a>
+<br/><br/>
+<b>Cloister</b> &nbsp;<code>Open source desktop app</code>
+<br/>
+A quiet, private, lightweight home for your messaging apps. The Windows installer is about 5&nbsp;MB, with no account and no telemetry.
+<br/><br/>
+<sub>Rust · Tauri 2 · Svelte 5 · TypeScript</sub>
+<br/>
+<a href="https://muntahisafwan.com/work/cloister/">Case study</a> · <a href="https://github.com/Muntahi-Safwan/Cloister">Source</a> · <a href="https://muntahi-safwan.github.io/Cloister/">Download</a>
 </td>
 </tr>
 </table>
 
 <br/>
 
-## 🛠️ Tech Stack
+## Lab
 
-<div align="center">
-
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&amp;theme=dark" />
-
-<br/><br/>
-
-**Backend & Data**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,prisma&amp;theme=dark" />
-
-<br/><br/>
-
-**Tools & Platforms**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vercel,figma&amp;theme=dark" />
-
-<br/><br/>
-
-**Exploring**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,tensorflow&amp;theme=dark" />
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
+The quiet work, done when there is no client brief. Mostly about making systems smaller, faster and more honest about what they know.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**🏢 Octarnal**
-Agency site for Octarnal itself — case studies, service pages, and booking flow built to convert visitors into client calls.
-<br/>[octarnal.com](https://octarnal.com) · `Next.js` `Motion Design`
-
-</td>
-<td width="50%" valign="top">
-
-**🌸 Elorva**
-E-commerce platform for a luxury fragrance and perfume-decant brand in Bangladesh — product catalog, gift-box builder, checkout.
-<br/>[elorvabd.com](https://www.elorvabd.com) · `Next.js` `E-commerce`
-
-</td>
+<td valign="top"><code>L/01</code></td>
+<td valign="top"><b>Adaptive graph compression for GraphRAG</b><br/>Using reinforcement learning to shrink a knowledge graph to a token budget while keeping the parts an answer depends on. <a href="https://muntahisafwan.com/writing/what-is-graphrag/">What is GraphRAG?</a></td>
+<td valign="top">Research&nbsp;·&nbsp;2026</td>
 </tr>
 <tr>
-<td valign="top">
-
-**🧘 Signal Wellness**
-Client site for a wellness/peptide-therapy platform — informational marketing site with consult booking.
-<br/>[signalwellness.io](https://signalwellness.io) · `Web` `Booking Flow`
-
-</td>
-<td valign="top">
-
-**💪 MyoFitness**
-Booking and marketing site for a Melbourne myotherapy and remedial massage clinic group across multiple locations.
-<br/>[myofitness.com.au](https://myofitness.com.au) · `Web` `Booking Flow`
-
-</td>
+<td valign="top"><code>L/02</code></td>
+<td valign="top"><b>OBHS-L, lossless audio compression</b><br/>An optimized block Huffman scheme for real-time lossless audio, written up with my co-authors and in revision at a Springer Nature journal.</td>
+<td valign="top">Paper&nbsp;·&nbsp;2026</td>
 </tr>
+</table>
+
+<br/>Using reinforcement learning to shrink a knowledge graph to a token budget while keeping the parts an answer depends on. [What is GraphRAG?](https://muntahisafwan.com/writing/what-is-graphrag/) | Research · 2026 |
+| `L/02` | **OBHS-L, lossless audio compression**<br/>An optimized block Huffman scheme for real-time lossless audio, written up with my co-authors and in revision at a Springer Nature journal. | Paper · 2026 |
+
+<br/>
+
+## Journey
+
+<img src="assets/journey.svg" width="100%" alt="Journey as a commit log. 2021: finish CS50x. 2023: start CSE at AIUB and start building for clients. 2024: software developer at Softeins Lab. Dean's List at AIUB, five times. December 2025: IT Executive on the R&D team at TDS Softlink. March 2026: found Octarnal. Ship an ERP for a bakery. Clients on three continents. 2026: OBHS-L lossless audio compression and graph compression for GraphRAG. Now: Octahive, where the lab and the studio meet." />
+
+<br/>
+
+## What I reach for
+
+<table>
+<tr><td valign="top"><b>Frontend</b></td><td>React · TypeScript · Next.js · TanStack Start · React Native · Svelte</td></tr>
+<tr><td valign="top"><b>Backend</b></td><td>Node.js · NestJS · Express.js · PostgreSQL · MongoDB · Drizzle ORM · Microservices · Multi-tenancy · Stripe · SSLCommerz</td></tr>
+<tr><td valign="top"><b>AI / ML</b></td><td>RAG · LLM APIs · Vector search · Knowledge graphs · Reinforcement learning · Python</td></tr>
+<tr><td valign="top"><b>Systems</b></td><td>Rust · Tauri · C / C++ · Compression · Cloudflare · Linux / VPS</td></tr>
+<tr><td valign="top"><b>Product</b></td><td>UI/UX design · Figma · Product scoping · Client delivery</td></tr>
 </table>
 
 <br/>
 
-## 🏢 Octarnal Digital Solutions
+## Writing
 
-Building modern digital products across web apps, SaaS, AI-powered applications, UI/UX, and custom software — for clients in Bangladesh, North America, Europe, and the GCC.
+<!-- BLOG-POST-LIST:START -->
+- [Why I Built Cloister: A 5 MB Messaging App in Rust and Tauri](https://muntahisafwan.com/writing/why-i-built-cloister/)
+- [How to Make Your Website Readable by ChatGPT, Claude and Perplexity](https://muntahisafwan.com/writing/make-your-website-readable-by-ai/)
+- [AI Agents That Draft, Humans Who Approve: How Octahive Is Designed](https://muntahisafwan.com/writing/octahive-agents-draft-humans-approve/)
+- [Tauri vs Electron: What I Learned Shipping a Desktop App](https://muntahisafwan.com/writing/tauri-vs-electron/)
+- [Why I Rebuilt My Portfolio in Astro Instead of Next.js](https://muntahisafwan.com/writing/why-i-rebuilt-my-portfolio-in-astro/)
+<!-- BLOG-POST-LIST:END -->
 
-**→ [octarnal.com](https://octarnal.com)**
+[All writing →](https://muntahisafwan.com/writing/)
 
 <br/>
 
-## 📊 GitHub Stats
-
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/Muntahi-Safwan?label=Followers&amp;style=for-the-badge&amp;color=0ea5e9&amp;logo=github&amp;logoColor=white" />
-
+<img src="https://streak-stats.demolab.com?user=Muntahi-Safwan&hide_border=true&background=0A0B0D&ring=C6FF4D&fire=C6FF4D&currStreakNum=E6EEDF&sideNums=E6EEDF&currStreakLabel=C6FF4D&sideLabels=8C9388&dates=8C9388&stroke=22262B" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Muntahi-Safwan&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=0ea5e9&amp;fire=0ea5e9&amp;currStreakLabel=0ea5e9" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Let's create a difference, together.
-
-<br/>
-
-<sub>Building. Learning. Researching. Creating.</sub>
+<sub>The full version, with the live demos, is at <a href="https://muntahisafwan.com">muntahisafwan.com</a></sub>
 
 </div>

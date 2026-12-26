@@ -20,7 +20,7 @@ I build software that people run their work on, and I am still a student while I
 
 <table>
 <tr>
-<td width="33%" valign="top"><code>I SHIP</code><br/><br/>Products that are live and in use. Elorva has taken more than BDT&nbsp;3&nbsp;million in revenue. Octahive is open for sign-ups.</td>
+<td width="33%" valign="top"><code>I SHIP</code><br/><br/>Products that are live and in use. Elorva has taken more than BDT&nbsp;8&nbsp;million in revenue. Octahive is open for sign-ups.</td>
 <td width="33%" valign="top"><code>I RESEARCH</code><br/><br/>A lossless audio codec paper in revision at a Springer Nature journal, and work on making GraphRAG cheaper.</td>
 <td width="33%" valign="top"><code>I SHARE</code><br/><br/>Cloister is open source, and I write down what the work teaches me.</td>
 </tr>
@@ -37,7 +37,7 @@ I build software that people run their work on, and I am still a student while I
 <br/><br/>
 <b>Elorva</b> &nbsp;<code>E-commerce platform</code>
 <br/>
-The online store, and the stock room behind it, for a luxury fragrance retailer in Bangladesh. More than BDT&nbsp;3&nbsp;million in revenue since launch.
+The online store, and the stock room behind it, for a luxury fragrance retailer in Bangladesh. More than BDT&nbsp;8&nbsp;million in revenue since launch.
 <br/><br/>
 <sub>Next.js · React · Express.js · MongoDB · SSLCommerz</sub>
 <br/>

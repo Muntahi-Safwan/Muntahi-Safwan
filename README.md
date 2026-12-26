@@ -100,14 +100,11 @@ The quiet work, done when there is no client brief. Mostly about making systems 
 </tr>
 </table>
 
-<br/>Using reinforcement learning to shrink a knowledge graph to a token budget while keeping the parts an answer depends on. [What is GraphRAG?](https://muntahisafwan.com/writing/what-is-graphrag/) | Research · 2026 |
-| `L/02` | **OBHS-L, lossless audio compression**<br/>An optimized block Huffman scheme for real-time lossless audio, written up with my co-authors and in revision at a Springer Nature journal. | Paper · 2026 |
-
 <br/>
 
 ## Journey
 
-<img src="assets/journey.svg" width="100%" alt="Journey as a commit log. 2021: finish CS50x. 2023: start CSE at AIUB and start building for clients. 2024: software developer at Softeins Lab. Dean's List at AIUB, five times. December 2025: IT Executive on the R&D team at TDS Softlink. March 2026: found Octarnal. Ship an ERP for a bakery. Clients on three continents. 2026: OBHS-L lossless audio compression and graph compression for GraphRAG. Now: Octahive, where the lab and the studio meet." />
+<img src="assets/journey.svg" width="100%" alt="Journey as a commit log. 2021: finish CS50x. 2023: start CSE at AIUB and start building for clients. 2024: software developer at Softeins Lab. Dean's List at AIUB, three times. December 2025: IT Executive on the R&D team at TDS Softlink. March 2026: found Octarnal. Ship an ERP for a bakery. Clients on three continents. 2026: OBHS-L lossless audio compression and graph compression for GraphRAG. Now: Octahive, where the lab and the studio meet." />
 
 <br/>
 
